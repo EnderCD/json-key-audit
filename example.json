@@ -1,0 +1,10 @@
+{
+  "thresholds": {
+    "low": 0.12,
+    "high": 0.85
+  },
+  "markers": [
+    {"label": "alpha", "active": true},
+    {"label": "beta", "active": false}
+  ]
+}
